@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GKE MCP Server and Gemini CLI Extension
 
 Enable MCP-compatible AI agents to interact with Google Kubernetes Engine.
@@ -170,3 +171,7 @@ To compile the binary and update the `gemini-cli` extension with your local chan
   - **NOT FOR PRODUCTION USE.**
   - **Data Sensitivity:** Avoid using untrusted data. NEVER input secrets, API keys, or sensitive information.
   - **Verify Outputs:** LLM responses can be unpredictable and may be inaccurate. Always verify results.
+=======
+# gke-mcp
+gke mcp for morupark
+>>>>>>> d53897d3cbb43eba68e3c192c86c20b7dfc287f2
