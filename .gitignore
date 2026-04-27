@@ -10,3 +10,12 @@ release-notes-*.html
 # UI dependencies
 ui/node_modules/
 ui/dist/
+
+# 빌드 결과물
+gke-mcp
+gke-mcp.exe
+dist/
+
+# 인증 정보 (절대 업로드 금지)
+*.json
+.env
