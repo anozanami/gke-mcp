@@ -15,7 +15,7 @@ require (
 	github.com/spf13/cobra v1.10.2
 	google.golang.org/adk v1.1.0
 	google.golang.org/api v0.276.0
-	google.golang.org/genai v1.54.0
+	google.golang.org/genai v1.64.0
 	google.golang.org/genproto v0.0.0-20260414002931-afd174a4e478
 	google.golang.org/protobuf v1.36.11
 	k8s.io/client-go v0.35.4
